@@ -1,0 +1,3 @@
+We use gulp to manage building the project. The general strategy for our build is to move all of the relevant files into a `dist/` folder, compiling or altering them as necessary. Some files, like the js and most html files, are simply copied over. The `index.html` file gets our javascript files injected into it using gulp-inject. The sass files are compiled into css. The configuration file is selected from our config folder based on the environment, and is renamed to config.js instead of config.dev.js or config.prod.js.
+
+After running gulp, you can start the application by running `npm start` or `node dist/server.js`. Running `node server.js` will **NOT** work.
