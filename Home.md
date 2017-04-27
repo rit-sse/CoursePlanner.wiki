@@ -8,3 +8,14 @@
 6. Next, run `gulp` to "build" the code
 7. If you are starting from an empty database, you also need to run `npm run setupSchools`, which will run a script to populate the database with all the schools in the U.S.
 8. Run `npm start` to start your server
+
+# .env file
+A .env file will need to be created in the root directory.
+This is used to define configurations for the database.
+
+.env file layout:
+
+        DB_USER=
+        DB_PASS=
+        DB_SECRET=
+
